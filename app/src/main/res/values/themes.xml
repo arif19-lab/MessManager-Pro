@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.MyFirstApp" parent="Theme.SplashScreen">
+        <!-- Red background like your logo -->
+        <item name="android:windowSplashScreenBackground">#FF2121</item>
+        
+        <!-- Animated M logo -->
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/animated_logo</item>
+        
+        <!-- Animation duration -->
+        <item name="android:windowSplashScreenAnimationDuration">1500</item>
+        
+        <!-- Post splash theme -->
+        <item name="postSplashScreenTheme">@style/Theme.MyFirstApp.Main</item>
+    </style>
+    
+    <style name="Theme.MyFirstApp.Main" parent="android:Theme.Material.Light.NoActionBar" />
+</resources>

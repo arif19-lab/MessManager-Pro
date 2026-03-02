@@ -1,0 +1,6 @@
+<animated-vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:drawable="@drawable/logo_m">
+    <target
+        android:name="m_stroke"
+        android:animation="@animator/draw_m" />
+</animated-vector>
